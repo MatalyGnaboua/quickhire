@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "Nexlayer Technologies",
+    "logo": "NT",
+    "salary": "₹6,00,000 / yr",
+    "type": "Remote",
+    "location": "India",
+    "tags": ["React", "CSS", "JavaScript"],
+    "description": "We are looking for a passionate Frontend Developer to join our growing team. You will build and maintain user-facing features for our SaaS platform, collaborate with designers and backend engineers, and help shape the technical direction of our product.\n\nYou'll work with modern tools like React, Tailwind, and Figma. We believe in async-first work culture, open communication, and continuous learning. This is a great opportunity for fresh graduates who want to grow fast in a startup environment.",
+    "responsibilities": [
+      "Build reusable React components and front-end libraries",
+      "Translate UI/UX designs into high-quality code",
+      "Optimize application for maximum speed and scalability",
+      "Participate in code reviews and team discussions"
+    ],
+    "requirements": [
+      "Strong understanding of HTML, CSS, JavaScript",
+      "Familiarity with React.js or any modern framework",
+      "Basic knowledge of Git and version control",
+      "Ability to work independently in a remote setting"
+    ],
+    "posted": "2 days ago"
+  },
+  {
+    "id": 2,
+    "title": "UI/UX Designer",
+    "company": "Inkraft Studio",
+    "logo": "IS",
+    "salary": "₹5,40,000 / yr",
+    "type": "Full-Time",
+    "location": "Bangalore",
+    "tags": ["Figma", "Prototyping", "User Research"],
+    "description": "Inkraft Studio is a design-first product agency building digital experiences for global brands. We're hiring a UI/UX Designer to help us craft intuitive, beautiful interfaces that users love.\n\nYou'll work end-to-end — from user research and wireframing to pixel-perfect Figma files and usability testing. We value designers who ask 'why' before jumping to 'how'.",
+    "responsibilities": [
+      "Create wireframes, prototypes, and high-fidelity designs in Figma",
+      "Conduct user research and synthesize insights",
+      "Collaborate with developers to ensure design fidelity",
+      "Maintain and evolve our design system"
+    ],
+    "requirements": [
+      "Portfolio demonstrating strong visual design skills",
+      "Proficiency in Figma or Sketch",
+      "Understanding of user-centered design principles",
+      "Good communication and presentation skills"
+    ],
+    "posted": "1 day ago"
+  },
+  {
+    "id": 3,
+    "title": "Data Analyst Intern",
+    "company": "Growthhive",
+    "logo": "GH",
+    "salary": "₹3,00,000 / yr",
+    "type": "Remote",
+    "location": "Remote",
+    "tags": ["Excel", "SQL", "Python"],
+    "description": "Growthhive is a B2B analytics startup helping companies make sense of their data. We're looking for a motivated Data Analyst Intern to join our team for 6 months with the possibility of a full-time offer.\n\nYou'll dig into datasets, find patterns, create dashboards, and present findings to stakeholders. This is a hands-on role where you'll learn faster than any bootcamp.",
+    "responsibilities": [
+      "Clean, transform, and analyze large datasets",
+      "Build dashboards using tools like Tableau or Power BI",
+      "Write SQL queries for data extraction",
+      "Present weekly insights to the product team"
+    ],
+    "requirements": [
+      "Basic knowledge of SQL and Excel",
+      "Familiarity with Python (pandas, numpy) is a plus",
+      "Analytical thinking and attention to detail",
+      "Currently pursuing or recently completed a relevant degree"
+    ],
+    "posted": "3 days ago"
+  },
+  {
+    "id": 4,
+    "title": "Backend Engineer",
+    "company": "Stacknode",
+    "logo": "SN",
+    "salary": "₹8,00,000 / yr",
+    "type": "Full-Time",
+    "location": "Hyderabad",
+    "tags": ["Node.js", "PostgreSQL", "Docker"],
+    "description": "Stacknode builds infrastructure tools for developer teams. We're hiring a Backend Engineer who loves clean APIs, scalable systems, and good documentation.\n\nYou'll own backend services from design to deployment. We work with Node.js, PostgreSQL, and Docker in a microservices architecture. This is a senior intern / junior engineer role — perfect for final-year students or fresh graduates.",
+    "responsibilities": [
+      "Design and build RESTful APIs",
+      "Write efficient database queries and manage migrations",
+      "Containerize services with Docker",
+      "Write unit and integration tests"
+    ],
+    "requirements": [
+      "Proficiency in Node.js or Python backend development",
+      "Understanding of REST APIs and HTTP",
+      "Basic knowledge of SQL and databases",
+      "Experience with Git is required"
+    ],
+    "posted": "5 days ago"
+  },
+  {
+    "id": 5,
+    "title": "Content Writer",
+    "company": "Wordsmith Co.",
+    "logo": "WC",
+    "salary": "₹3,60,000 / yr",
+    "type": "Remote",
+    "location": "Remote",
+    "tags": ["SEO", "Blogging", "Copywriting"],
+    "description": "Wordsmith Co. is a content marketing agency working with tech startups across India and Southeast Asia. We need a talented Content Writer who can research, write, and edit high-quality articles, landing pages, and newsletters.\n\nThis is a fully remote, flexible role. You'll have ownership of your content calendar and the freedom to pitch new ideas.",
+    "responsibilities": [
+      "Write SEO-optimized blog posts (1000–2000 words)",
+      "Create email newsletters and social media copy",
+      "Research topics deeply and fact-check claims",
+      "Collaborate with designers for visual content"
+    ],
+    "requirements": [
+      "Excellent written English with a clear, engaging style",
+      "Basic understanding of SEO principles",
+      "Ability to meet deadlines consistently",
+      "Portfolio of at least 3 published articles"
+    ],
+    "posted": "1 week ago"
+  },
+  {
+    "id": 6,
+    "title": "Product Manager Trainee",
+    "company": "LaunchPad VC",
+    "logo": "LP",
+    "salary": "₹5,00,000 / yr",
+    "type": "Full-Time",
+    "location": "Mumbai",
+    "tags": ["Product", "Roadmap", "Agile"],
+    "description": "LaunchPad VC is a venture studio that builds and funds early-stage startups. We're hiring a Product Manager Trainee to work directly with our portfolio founders on product strategy, user research, and go-to-market.\n\nThis is not a typical PM role — you'll get exposure to multiple products at once and move fast. Ideal for graduates who want to transition into product management.",
+    "responsibilities": [
+      "Define product requirements and write detailed specs",
+      "Conduct user interviews and synthesize feedback",
+      "Work with engineering to prioritize the roadmap",
+      "Track KPIs and present to stakeholders"
+    ],
+    "requirements": [
+      "Strong analytical and problem-solving skills",
+      "Excellent communication, both written and verbal",
+      "Familiarity with tools like Notion, Jira, or Linear",
+      "Passion for technology and startups"
+    ],
+    "posted": "4 days ago"
+  }
+]
